@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XE Sniper | Master Precision Financial Trading & Institutional Price Action</title>
+    <meta name="description" content="Master precision financial trading with XE Sniper (Anur). 5+ years of live market experience, free structured YouTube course academy, vlogs, and elite Telegram trading community.">
+    <meta name="keywords" content="XE Sniper, Anur, trading education, price action, forex trading, liquidity trading, telegram signals, trading academy, ethiopia forex">
+    
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Three.js for 3D Cyber Canvas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- 3D Canvas Background -->
+    <canvas id="bg-3d-canvas"></canvas>
+
+
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#home" class="logo-group nav-link">
+                <div class="logo-icon-wrapper logo-img-wrapper">
+                    <img src="https://i.ibb.co/X1DT6Xx/photo-2026-07-28-08-00-04.jpg" alt="XE Sniper Logo" class="brand-logo-img">
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">XE <span class="gold-text">SNIPER</span></span>
+                    <span class="brand-tag">PRECISION TRADING</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <a href="#home" class="nav-item active" data-page="home">
+                    <i data-lucide="home"></i> Home
+                </a>
+                <a href="#course" class="nav-item" data-page="course">
+                    <i data-lucide="graduation-cap"></i> Full Course
+                </a>
+                <a href="#about" class="nav-item" data-page="about">
+                    <i data-lucide="shield-check"></i> About Us
+                </a>
+                <a href="#contact" class="nav-item" data-page="contact">
+                    <i data-lucide="message-square"></i> Contact
+                </a>
+            </nav>
+
+            <!-- Header Action Buttons -->
+            <div class="header-actions">
+                <button class="btn-icon-calc" id="open-calc-btn" title="Open Lot Size Calculator">
+                    <i data-lucide="calculator"></i>
+                </button>
+                <a href="https://t.me/Xe_snipe" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-glow">
+                    <i data-lucide="send"></i> Join Telegram
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <div class="mobile-menu-inner">
+                <a href="#home" class="mobile-nav-item active" data-page="home">
+                    <i data-lucide="home"></i> Home
+                </a>
+                <a href="#course" class="mobile-nav-item" data-page="course">
+                    <i data-lucide="graduation-cap"></i> Full Course
+                </a>
+                <a href="#about" class="mobile-nav-item" data-page="about">
+                    <i data-lucide="shield-check"></i> About Us
+                </a>
+                <a href="#contact" class="mobile-nav-item" data-page="contact">
+                    <i data-lucide="message-square"></i> Contact
+                </a>
+                <div class="mobile-menu-cta">
+                    <a href="https://t.me/Xe_snipe" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-full">
+                        <i data-lucide="send"></i> Join Telegram Channel
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container containing 4 Page Views -->
+    <main id="app-content">
+
+        <!-- ========================================== -->
+        <!-- PAGE 1: HOME PAGE -->
+        <!-- ========================================== -->
+        <div id="page-home" class="page-view active">
+            <!-- Hero Section with Custom Background Image -->
+            <section class="hero-section hero-bg-custom">
+                <div class="hero-overlay"></div>
+                <div class="container hero-container">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span> 5 YEARS LIVE MARKET TRACK RECORD
+                    </div>
+                    <h1 class="hero-title">
+                        Master Precision Financial Trading with <span class="gold-gradient-text">XE Sniper</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Elevate your market edge with institutional liquidity, strict risk management, and high-probability price action strategies. Zero fluff, 100% execution clarity.
+                    </p>
+                    
+                    <div class="hero-ctas">
+                        <a href="https://t.me/Xe_snipe" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-large btn-glow">
+                            <i data-lucide="send"></i> Join Telegram Community
+                        </a>
+                        <a href="#course" class="btn btn-outline-gold btn-large nav-link">
+                            <i data-lucide="play-circle"></i> Explore Free Course
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Trust & Experience Metrics Bar -->
+            <section class="trust-bar-section">
+                <div class="container">
+                    <div class="metrics-grid">
+                        <div class="metric-card tilt-card">
+                            <div class="metric-icon"><i data-lucide="award"></i></div>
+                            <div class="metric-value counter" data-target="5">5+</div>
+                            <div class="metric-label">Years Experience</div>
+                            <div class="metric-sub">Live Market Proven</div>
+                        </div>
+                        <div class="metric-card tilt-card">
+                            <div class="metric-icon"><i data-lucide="book-open"></i></div>
+                            <div class="metric-value">100%</div>
+                            <div class="metric-label">Free Full Course</div>
+                            <div class="metric-sub">No Hidden Paywalls</div>
+                        </div>
+                        <div class="metric-card tilt-card">
+                            <div class="metric-icon"><i data-lucide="users"></i></div>
+                            <div class="metric-value counter" data-target="15000">15K+</div>
+                            <div class="metric-label">Active Members</div>
+                            <div class="metric-sub">Thriving Telegram Ecosystem</div>
+                        </div>
+                        <div class="metric-card tilt-card">
+                            <div class="metric-icon"><i data-lucide="candlestick-chart"></i></div>
+                            <div class="metric-value">100%</div>
+                            <div class="metric-label">Price Action Focus</div>
+                            <div class="metric-sub">Institutional Order Flow</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MY STORY SECTION (HOME PAGE) -->
+            <section class="section my-story-section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-subtitle">MEET THE MENTOR</span>
+                        <h2 class="section-title">My Story - XE Sniper</h2>
+                        <p class="section-desc">Discover how Anur rose from humble beginnings in Ethiopia to becoming one of the most recognized forex traders and mentors worldwide.</p>
+                    </div>
+
+                    <div class="my-story-card tilt-card">
+                        <div class="grid-2col align-center gap-large">
+                            <div class="story-video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/ipBV5bZs96o" 
+                                    title="My Story - XE Sniper" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="story-text-content">
+                                <span class="badge-module">FEATURED STORY</span>
+                                <h3>Rise to Profitability & Global Mentorship</h3>
+                                <p class="lead-story-text">XE Sniper (Anur) is a young Ethiopian trader who achieved consistent profitability by the age of 22, becoming one of the most recognized figures in Ethiopia's forex trading scene.</p>
+                                <p>From his early days, he focused on mastering market structure, smart money concepts, and risk management — skills that set him apart and helped him grow rapidly in the industry.</p>
+                                <p>Now based in Dubai, he is expanding his reach globally — trading, investing, and mentoring traders from around the world to achieve financial freedom through discipline, strategy, and proven systems.</p>
+                                <a href="https://t.me/Xe_snipe" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-glow" style="margin-top: 14px;">
+                                    <i data-lucide="send"></i> Join Anur's Telegram Group
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Core Pillars / Methodology -->
+            <section class="section pillars-section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-subtitle">THE XE SNIPER EDGE</span>
+                        <h2 class="section-title">Core Trading Methodology</h2>
+                        <p class="section-desc">Built on 5 years of trial, refinement, and live market execution. Master the three foundational pillars of institutional trading.</p>
+                    </div>
+
+                    <div class="pillars-grid">
+                        <div class="pillar-card tilt-card">
+                            <div class="pillar-number">01</div>
+                            <div class="pillar-icon-box">
+                                <i data-lucide="layers"></i>
+                            </div>
+                            <h3>Market Structure & Liquidity</h3>
+                            <p>Learn how smart money manipulates liquidity pools, engineers retail traps, and creates high-probability fair value gaps. Enter where others get stopped out.</p>
+                            <ul class="pillar-list">
+                                <li><i data-lucide="check-circle-2"></i> Liquidity Sweeps & Order Blocks</li>
+                                <li><i data-lucide="check-circle-2"></i> Premium vs. Discount Array Zones</li>
+                                <li><i data-lucide="check-circle-2"></i> Multi-Timeframe Structure Mapping</li>
+                            </ul>
+                        </div>
+
+                        <div class="pillar-card tilt-card highlighted-pillar">
+                            <div class="pillar-number">02</div>
+                            <div class="pillar-icon-box">
+                                <i data-lucide="shield-alert"></i>
+                            </div>
+                            <h3>Strict Risk Management</h3>
+                            <p>Capital preservation is key to longevity. We focus on strict position sizing, asymmetric risk-to-reward ratios (1:3 to 1:10), and mathematical draw-down control.</p>
+                            <ul class="pillar-list">
+                                <li><i data-lucide="check-circle-2"></i> Fixed Percentage Risk Per Trade (0.5% - 1%)</li>
+                                <li><i data-lucide="check-circle-2"></i> Dynamic Stop Loss & Break-Even Rules</li>
+                                <li><i data-lucide="check-circle-2"></i> Portfolio Drawdown Mitigation</li>
+                            </ul>
+                        </div>
+
+                        <div class="pillar-card tilt-card">
+                            <div class="pillar-number">03</div>
+                            <div class="pillar-icon-box">
+                                <i data-lucide="brain"></i>
+                            </div>
+                            <h3>Trading Psychology & Execution</h3>
+                            <p>Overcome FOMO, over-trading, and emotional bias. Cultivate the cold discipline of an institutional sniper waiting for the precise trigger.</p>
+                            <ul class="pillar-list">
+                                <li><i data-lucide="check-circle-2"></i> Rules-Based Execution Checklists</li>
+                                <li><i data-lucide="check-circle-2"></i> Emotionless Trade Management</li>
+                                <li><i data-lucide="check-circle-2"></i> Daily Pre-Market Journaling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Course Sneak Peek -->
+            <section class="section course-preview-section">
+                <div class="container">
+                    <div class="section-header-flex">
+                        <div>
+                            <span class="section-subtitle">FREE YOUTUBE ACADEMY</span>
+                            <h2 class="section-title">Featured Course Lessons</h2>
+                        </div>
+                        <a href="#course" class="btn btn-outline-gold nav-link">
+                            View All Lessons <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="featured-video-grid">
+                        <div class="video-card tilt-card">
+                            <div class="video-thumbnail-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/nCh7n1ttOeo" 
+                                    title="Lesson 1 - Market Structure & Fundamentals" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="video-card-body">
+                                <div class="video-meta">
+                                    <span class="badge-module">LESSON 01</span>
+                                    <span class="video-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="video-title">Forex Trading Masterclass Part 1</h3>
+                                <p class="video-summary">Master the foundations of institutional price action and market structure with XE Sniper.</p>
+                            </div>
+                        </div>
+
+                        <div class="video-card tilt-card">
+                            <div class="video-thumbnail-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/vsOUT2tVpz4" 
+                                    title="Lesson 2 - Liquidity Sweeps & Execution" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="video-card-body">
+                                <div class="video-meta">
+                                    <span class="badge-module">LESSON 02</span>
+                                    <span class="video-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="video-title">Market Structure & Liquidity Grabs</h3>
+                                <p class="video-summary">Learn how smart money targets liquidity pools and how to align with institutional momentum.</p>
+                            </div>
+                        </div>
+
+                        <div class="video-card tilt-card">
+                            <div class="video-thumbnail-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/INZRfH6BCJI" 
+                                    title="Lesson 3 - Precision Order Blocks" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="video-card-body">
+                                <div class="video-meta">
+                                    <span class="badge-module">LESSON 03</span>
+                                    <span class="video-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="video-title">Precision Order Block Entries</h3>
+                                <p class="video-summary">Pinpoint high-probability order blocks and fair value gaps for maximum risk-to-reward setups.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Community Ecosystem Section -->
+            <section class="section ecosystem-section">
+                <div class="container">
+                    <div class="ecosystem-banner">
+                        <div class="ecosystem-content">
+                            <span class="section-subtitle gold-text">THE XE SNIPER ECOSYSTEM</span>
+                            <h2>Direct Access To Daily Market Analysis & Signals</h2>
+                            <p>Join thousands of traders receiving live chart breakdowns, London & New York session setups, and instant telegram alerts every day.</p>
+                            
+                            <div class="ecosystem-badges">
+                                <div class="eco-badge"><i data-lucide="bar-chart-3"></i> Daily Market Analysis</div>
+                                <div class="eco-badge"><i data-lucide="bell-ring"></i> Live Chart Alerts</div>
+                                <div class="eco-badge"><i data-lucide="shield-check"></i> Verified Trade Setups</div>
+                                <div class="eco-badge"><i data-lucide="message-circle"></i> Active Community Chat</div>
+                            </div>
+
+                            <div class="ecosystem-ctas">
+                                <a href="https://t.me/Xe_snipe" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-large btn-glow">
+                                    <i data-lucide="send"></i> Join Official Telegram Channel
+                                </a>
+                            </div>
+                        </div>
+                        <div class="ecosystem-visual">
+                            <div class="telegram-preview-card">
+                                <div class="tg-card-header">
+                                    <div class="tg-avatar">XE</div>
+                                    <div>
+                                        <div class="tg-title">XE Sniper Official Channel</div>
+                                        <div class="tg-sub">15,420 subscribers • Live</div>
+                                    </div>
+                                </div>
+                                <div class="tg-card-message">
+                                    <span class="tg-tag">#XAUUSD #ANALYSIS</span>
+                                    <p><strong>XAU/USD 15M Sniper Setup:</strong> Price cleared liquidity above $2,655. Looking for a retest into the 15M Order Block at $2,648 for long execution. R:R = 1:6.5 ??</p>
+                                    <div class="tg-stats"><span><i data-lucide="eye"></i> 4.2k views</span> <span>08:45 AM</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials -->
+            <section class="section proof-section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-subtitle">COMMUNITY RESULTS</span>
+                        <h2 class="section-title">Trader Testimonials & Setups</h2>
+                        <p class="section-desc">See what active traders say about the XE Sniper free academy and price action insights.</p>
+                    </div>
+
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card tilt-card">
+                            <div class="stars">?????</div>
+                            <p class="quote">"XE Sniper completely transformed how I look at market structure. I used to get stopped out constantly on liquidity grabs. Now I wait for the sweep and execute with confidence."</p>
+                            <div class="trader-info">
+                                <div class="trader-avatar">MK</div>
+                                <div>
+                                    <div class="trader-name">Marcus K.</div>
+                                    <div class="trader-meta">Full-time Forex Trader • 2 Yrs Member</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card tilt-card">
+                            <div class="stars">?????</div>
+                            <p class="quote">"The fact that this entire course is 100% free on YouTube with zero hidden upsells blows my mind. The risk management module saved my trading account."</p>
+                            <div class="trader-info">
+                                <div class="trader-avatar">DR</div>
+                                <div>
+                                    <div class="trader-name">Daniel R.</div>
+                                    <div class="trader-meta">Gold Trader • 1.5 Yrs Member</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card tilt-card">
+                            <div class="stars">?????</div>
+                            <p class="quote">"The Telegram channel market analysis every morning is spot on. Clear order block zones, logical stop placement, and no hype. Pure institutional trading."</p>
+                            <div class="trader-info">
+                                <div class="trader-avatar">SL</div>
+                                <div>
+                                    <div class="trader-name">Sarah L.</div>
+                                    <div class="trader-meta">Indices & FX Trader • 8 Mos Member</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- PAGE 2: FULL COURSE PAGE -->
+        <!-- ========================================== -->
+        <div id="page-course" class="page-view">
+            <section class="course-header-section">
+                <div class="container text-center">
+                    <span class="section-subtitle">STRUCTURED LEARNING PATH</span>
+                    <h1 class="page-title">Complete Trading Academy</h1>
+                    <p class="page-desc">Explore our full library of structured forex trading lessons and exclusive vlogs directly from XE Sniper.</p>
+
+                    <!-- Filter Controls with All Lessons and Vlogs -->
+                    <div class="filter-wrapper">
+                        <div class="filter-chips" id="filter-chips">
+                            <button class="chip active" data-filter="all">All Lessons</button>
+                            <button class="chip" data-filter="vlogs">Vlogs</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Telegram Lesson Companion Banner -->
+            <div class="container">
+                <div class="companion-banner">
+                    <div class="banner-text">
+                        <i data-lucide="message-square-plus" class="gold-text"></i>
+                        <span><strong>Have questions about a lesson?</strong> Share your chart markups and get live feedback in our Telegram group.</span>
+                    </div>
+                    <a href="https://t.me/Xe_snipe" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-sm">
+                        <i data-lucide="send"></i> Join Discussion Group
+                    </a>
+                </div>
+            </div>
+
+            <!-- YouTube Video Library Grid -->
+            <section class="section academy-grid-section">
+                <div class="container">
+                    <div class="course-grid" id="course-grid">
+
+                        <!-- ALL LESSONS VIDEOS (9 OFFICIAL EMBEDS) -->
+                        <div class="course-card tilt-card" data-category="all" data-title="trading lesson 1 market structure">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/nCh7n1ttOeo" 
+                                    title="Trading Lesson 1" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module">LESSON 01</span>
+                                    <span class="badge-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="course-title">Trading Lesson 1 - Market Structure & Fundamentals</h3>
+                                <p class="course-summary">Essential foundations of price action and smart money concepts.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="all" data-title="trading lesson 2 liquidity sweeps">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/vsOUT2tVpz4" 
+                                    title="Trading Lesson 2" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module">LESSON 02</span>
+                                    <span class="badge-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="course-title">Trading Lesson 2 - Liquidity Sweeps & Execution</h3>
+                                <p class="course-summary">Identifying retail liquidity traps and entering with institutional volume.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="all" data-title="trading lesson 3 precision order blocks">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/INZRfH6BCJI" 
+                                    title="Trading Lesson 3" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module">LESSON 03</span>
+                                    <span class="badge-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="course-title">Trading Lesson 3 - Precision Order Blocks</h3>
+                                <p class="course-summary">Unlocking high R:R setups with precise order block identification.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="all" data-title="trading lesson 4 risk management">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/TrWcQcrzrdE" 
+                                    title="Trading Lesson 4" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module">LESSON 04</span>
+                                    <span class="badge-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="course-title">Trading Lesson 4 - Risk Management Rules</h3>
+                                <p class="course-summary">How to manage risk like a professional trader to protect capital.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="all" data-title="trading lesson 5 fair value gap fvg">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/wyc4pyBHgIA" 
+                                    title="Trading Lesson 5" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module">LESSON 05</span>
+                                    <span class="badge-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="course-title">Trading Lesson 5 - Fair Value Gap Strategies</h3>
+                                <p class="course-summary">Capitalizing on market imbalances and FVG entries.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="all" data-title="trading lesson 6 multi-timeframe analysis">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/9Vf2GR6R3IU" 
+                                    title="Trading Lesson 6" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module">LESSON 06</span>
+                                    <span class="badge-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="course-title">Trading Lesson 6 - Multi-Timeframe Analysis</h3>
+                                <p class="course-summary">Aligning higher timeframe bias with lower timeframe entry triggers.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="all" data-title="trading lesson 7 session timing killzones">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/2rrmvdDe5ys" 
+                                    title="Trading Lesson 7" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module">LESSON 07</span>
+                                    <span class="badge-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="course-title">Trading Lesson 7 - Session Timing & Killzones</h3>
+                                <p class="course-summary">Trading during high volatility London & New York session openings.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="all" data-title="trading lesson 8 psychology mindset">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/zj4s7O3FVnc" 
+                                    title="Trading Lesson 8" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module">LESSON 08</span>
+                                    <span class="badge-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="course-title">Trading Lesson 8 - Master Trade Psychology</h3>
+                                <p class="course-summary">Building discipline and eliminating FOMO during live market execution.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="all" data-title="trading lesson 9 execution plan">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/qZOqiD5UYfk" 
+                                    title="Trading Lesson 9" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module">LESSON 09</span>
+                                    <span class="badge-duration"><i data-lucide="play-circle"></i> Watch Video</span>
+                                </div>
+                                <h3 class="course-title">Trading Lesson 9 - Complete Execution Plan</h3>
+                                <p class="course-summary">Synthesizing strategy rules into a bulletproof daily trading checklist.</p>
+                            </div>
+                        </div>
+
+                        <!-- VLOGS SECTION VIDEOS (3 OFFICIAL EMBEDS) -->
+                        <div class="course-card tilt-card" data-category="vlogs" data-title="xe sniper vlog 1 lifestyle dubai">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/oUjkbxbwVYY" 
+                                    title="XE Sniper Vlog 1" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module badge-vlog">VLOG 01</span>
+                                    <span class="badge-duration"><i data-lucide="video"></i> Watch Vlog</span>
+                                </div>
+                                <h3 class="course-title">XE Sniper Vlog 1 - Trading Lifestyle & Behind The Scenes</h3>
+                                <p class="course-summary">Inside look into Anur's trading routine, mindset, and daily life in Dubai.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="vlogs" data-title="xe sniper vlog 2 live market dubai">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/9GxDjJEduUI" 
+                                    title="XE Sniper Vlog 2" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module badge-vlog">VLOG 02</span>
+                                    <span class="badge-duration"><i data-lucide="video"></i> Watch Vlog</span>
+                                </div>
+                                <h3 class="course-title">XE Sniper Vlog 2 - Live Market Reactions & Dubai Journey</h3>
+                                <p class="course-summary">Real-time market observations, trading discipline, and community updates.</p>
+                            </div>
+                        </div>
+
+                        <div class="course-card tilt-card" data-category="vlogs" data-title="xe sniper vlog 3 global expansion mentorship">
+                            <div class="video-container">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/IO6upCdos3E" 
+                                    title="XE Sniper Vlog 3" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen 
+                                    loading="lazy" 
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <div class="course-card-content">
+                                <div class="card-top-meta">
+                                    <span class="badge-module badge-vlog">VLOG 03</span>
+                                    <span class="badge-duration"><i data-lucide="video"></i> Watch Vlog</span>
+                                </div>
+                                <h3 class="course-title">XE Sniper Vlog 3 - Mentorship & Global Expansion</h3>
+                                <p class="course-summary">Reflections on guiding thousands of Ethiopian and global traders toward financial freedom.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- PAGE 3: ABOUT US PAGE -->
+        <!-- ========================================== -->
+        <div id="page-about" class="page-view">
+            <section class="about-hero-section">
+                <div class="container">
+                    <div class="grid-2col align-center gap-large">
+                        <div class="about-text-col">
+                            <span class="section-subtitle">THE XE SNIPER STORY</span>
+                            <h1 class="page-title">From Ethiopia to Dubai: 5 Years of Uncompromising Market Execution</h1>
+                            <p class="lead-text">XE Sniper (Anur) achieved consistent forex profitability by age 22, becoming a beacon of inspiration and mentorship for ambitious traders worldwide.</p>
+                            <p class="body-text">Founded on principles of discipline, market structure, and smart money concepts, XE Sniper has influenced thousands of young Ethiopian traders, guiding them toward consistency and true financial freedom.</p>
+                        </div>
+                        <div class="about-visual-col">
+                            <div class="about-image-card tilt-card">
+                                <img src="https://i.ibb.co/bRHCH4Jn/photo-2026-07-28-08-07-14.jpg" alt="XE Sniper Anur" class="about-profile-img">
+                                <div class="about-img-caption">
+                                    <span class="gold-text">XE SNIPER (ANUR)</span>
+                                    <span>Founder & Master Mentor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Philosophy & Core Values -->
+            <section class="section philosophy-section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-subtitle">FOUNDATIONAL VALUES</span>
+                        <h2 class="section-title">Core Philosophy & Principles</h2>
+                    </div>
+
+                    <div class="philosophy-grid">
+                        <div class="philo-card tilt-card">
+                            <div class="philo-icon"><i data-lucide="target"></i></div>
+                            <h3>Precision Over Frequency</h3>
+                            <p>We do not take 10 random trades a day. We wait patiently like a sniper for high-confluence setups where risk is minimal and reward is asymmetrical.</p>
+                        </div>
+                        <div class="philo-card tilt-card">
+                            <div class="philo-icon"><i data-lucide="lock"></i></div>
+                            <h3>Capital Preservation First</h3>
+                            <p>Protecting your account balance comes before chasing profits. If you master risk preservation, profitability becomes a natural byproduct.</p>
+                        </div>
+                        <div class="philo-card tilt-card">
+                            <div class="philo-icon"><i data-lucide="eye"></i></div>
+                            <h3>Zero "Get Rich Quick" Hype</h3>
+                            <p>Trading is a serious profession requiring patience, data, and emotional maturity. We maintain absolute transparency with zero false promises.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5-Year Milestone Breakdown Timeline -->
+            <section class="section timeline-section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-subtitle">THE JOURNEY</span>
+                        <h2 class="section-title">5-Year Evolution Timeline</h2>
+                        <p class="section-desc">How half a decade of live chart experience forged the XE Sniper trading model.</p>
+                    </div>
+
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content tilt-card">
+                                <span class="timeline-year">YEARS 1 – 2</span>
+                                <h3>Foundation & Strategy Testing</h3>
+                                <p>Explored indicators, retail chart patterns, and algorithmic strategies. Identified structural flaws in retail methods and shifted focus toward raw price action, bank liquidity, and central bank timing.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content tilt-card">
+                                <span class="timeline-year">YEARS 3 – 4</span>
+                                <h3>Live Market Execution & Consistent Profitability</h3>
+                                <p>Achieved consistent profitability by age 22 in Ethiopia. Strictly backtested institutional order blocks, liquidity sweeps, and fair value gaps with drawdown control.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot highlight-dot"></div>
+                            <div class="timeline-content tilt-card highlighted-timeline">
+                                <span class="timeline-year gold-text">YEAR 5+</span>
+                                <h3>Global Expansion & Dubai Community</h3>
+                                <p>Expanded operations to Dubai. Mentoring thousands of traders worldwide with VIP signals, 1-on-1 coaching, and free YouTube education.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Comparison Grid -->
+            <section class="section comparison-section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-subtitle">THE DIFFERENCE</span>
+                        <h2 class="section-title">Why Learn With XE Sniper?</h2>
+                    </div>
+
+                    <div class="table-wrapper tilt-card">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>Feature / Value</th>
+                                    <th class="negative-header">Typical Paid "Guru" Courses</th>
+                                    <th class="positive-header">XE Sniper Platform</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Course Cost</strong></td>
+                                    <td class="negative-cell">$1,500 – $5,000 Upfront Paywall</td>
+                                    <td class="positive-cell"><i data-lucide="check-circle-2"></i> 100% Free YouTube Video Academy</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Methodology</strong></td>
+                                    <td class="negative-cell">Lagging indicators (RSI, MACD, Moving Averages)</td>
+                                    <td class="positive-cell"><i data-lucide="check-circle-2"></i> Institutional Liquidity & Order Blocks</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Risk Management</strong></td>
+                                    <td class="negative-cell">Unrealistic 90% Win-Rate Hype (High Drawdown)</td>
+                                    <td class="positive-cell"><i data-lucide="check-circle-2"></i> Strict 1:3 to 1:10 R:R Ratio Emphasis</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Community Access</strong></td>
+                                    <td class="negative-cell">Expensive monthly recurring fees</td>
+                                    <td class="positive-cell"><i data-lucide="check-circle-2"></i> Active Free Telegram Group & VIP Mentorship</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Transparency</strong></td>
+                                    <td class="negative-cell">Luxury car rentals & fake screenshots</td>
+                                    <td class="positive-cell"><i data-lucide="check-circle-2"></i> Proven 5-year track record from Ethiopia to Dubai</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- PAGE 4: CONTACT & FAQ PAGE -->
+        <!-- ========================================== -->
+        <div id="page-contact" class="page-view">
+            <section class="contact-hero-section">
+                <div class="container text-center">
+                    <span class="section-subtitle">CONNECT WITH US</span>
+                    <h1 class="page-title">Telegram & Direct Inquiry Hub</h1>
+                    <p class="page-desc">Join our official channels for real-time market updates, or get in touch for business inquiries and mentorship questions.</p>
+                </div>
+            </section>
+
+            <!-- Primary Connect Cards (Telegram First) -->
+            <section class="section contact-hubs-section">
+                <div class="container">
+                    <div class="grid-2col">
+                        <div class="contact-hub-card tilt-card">
+                            <div class="hub-icon-box emerald"><i data-lucide="send"></i></div>
+                            <h3>Official Telegram Channel</h3>
+                            <p>Daily live market setups, session liquidity updates, and free educational video alerts.</p>
+                            <div class="hub-meta"><i data-lucide="users"></i> 15,000+ Active Traders</div>
+                            <a href="https://t.me/Xe_snipe" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-full btn-glow">
+                                <i data-lucide="external-link"></i> Join @Xe_snipe Telegram
+                            </a>
+                        </div>
+
+                        <div class="contact-hub-card tilt-card">
+                            <div class="hub-icon-box gold"><i data-lucide="user-check"></i></div>
+                            <h3>Direct Admin Support</h3>
+                            <p>Personal questions regarding course lessons, channel access, or 1-on-1 coaching.</p>
+                            <div class="hub-meta"><i data-lucide="clock"></i> Avg Response: &lt; 15 Mins</div>
+                            <a href="https://t.me/Xe_snipe" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-full">
+                                <i data-lucide="message-circle"></i> Message Admin on Telegram
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Business Inquiry Form & FAQs Section -->
+            <section class="section form-faq-section">
+                <div class="container">
+                    <div class="grid-2col gap-large">
+                        <!-- Direct Inquiry Form -->
+                        <div class="form-container-card tilt-card">
+                            <div class="form-header">
+                                <h3><i data-lucide="mail"></i> Direct Inquiry Form</h3>
+                                <p>Send us a direct message for mentorship questions, partnerships, or media inquiries.</p>
+                            </div>
+                            <form id="contact-form" class="custom-form">
+                                <div class="form-group">
+                                    <label for="contact-name">Your Full Name</label>
+                                    <input type="text" id="contact-name" placeholder="e.g. Alex Morgan" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-handle">Email or Telegram Handle</label>
+                                    <input type="text" id="contact-handle" placeholder="e.g. alex@gmail.com or @alex_trader" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-subject">Subject</label>
+                                    <select id="contact-subject" required>
+                                        <option value="" disabled selected>Select Inquiry Type</option>
+                                        <option value="coaching">1-on-1 Coaching & VIP</option>
+                                        <option value="course">Course Question</option>
+                                        <option value="telegram">Telegram Community</option>
+                                        <option value="sponsorship">Sponsorship / Business</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-message">Message</label>
+                                    <textarea id="contact-message" rows="5" placeholder="How can we help you?" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-gold btn-full">
+                                    <i data-lucide="send"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- FAQ Accordion -->
+                        <div class="faq-container">
+                            <div class="faq-header">
+                                <span class="section-subtitle">NEED ANSWERS?</span>
+                                <h3>Frequently Asked Questions</h3>
+                            </div>
+
+                            <div class="accordion" id="faq-accordion">
+                                <div class="accordion-item active">
+                                    <button class="accordion-header">
+                                        <span>Who is "XE Sniper"?</span>
+                                        <i data-lucide="chevron-down" class="acc-icon"></i>
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p>XE Sniper (Anur) is a young Ethiopian trader who achieved consistent profitability by the age of 22, becoming one of the most recognized figures in Ethiopia's forex trading scene. From his early days, he focused on mastering market structure, smart money concepts, and risk management — skills that set him apart and helped him grow rapidly in the industry. Respected as both a trader and mentor, XE Sniper has influenced thousands of young Ethiopian traders, guiding them toward consistency and profitability. Now based in Dubai, he is expanding his reach globally — trading, investing, and mentoring traders from around the world. More than just a trader, XE Sniper is building a strong community of ambitious individuals who want to achieve financial freedom through discipline, strategy, and proven systems. His story is proof that with focus, dedication, and the right mindset, it's possible to rise from humble beginnings and inspire others to follow the same path.</p>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        <span>What is Forex Trading?</span>
+                                        <i data-lucide="chevron-down" class="acc-icon"></i>
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p>Forex (foreign exchange) trading is the process of buying and selling currencies to profit from changes in their value. As the world's largest financial market, it lets traders speculate on popular pairs like EUR/USD or GBP/JPY. The concept is simple: buy low, sell high — or sell high, buy low. Because the forex market runs 24 hours a day, 5 days a week with unmatched liquidity, it offers endless opportunities for day traders, swing traders, and long-term investors.</p>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        <span>How Does XE Sniper Help Your Forex Journey?</span>
+                                        <i data-lucide="chevron-down" class="acc-icon"></i>
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p>XE Sniper guides your forex journey by providing real, proven tools to succeed — not just theory. Through his VIP signal group, 1-on-1 coaching, and master mentorship, he simplifies complex concepts into clear, actionable steps. You gain access to sniper trade setups, in-depth market breakdowns, and the same strategies he used to achieve consistent profitability. Whether you're a complete beginner or a struggling trader, XE Sniper helps you skip years of trial and error, trade with confidence, and build real financial independence.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Calculator Modal -->
+    <div class="modal-backdrop" id="calc-modal">
+        <div class="modal-content tilt-card">
+            <button class="modal-close" id="close-calc-btn"><i data-lucide="x"></i></button>
+            <div class="modal-header">
+                <i data-lucide="calculator" class="gold-text"></i>
+                <h3>Sniper Lot Size & Risk Calculator</h3>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="calc-balance">Account Balance ($)</label>
+                    <input type="number" id="calc-balance" value="10000" step="100">
+                </div>
+                <div class="form-group">
+                    <label for="calc-risk">Risk Percentage (%)</label>
+                    <input type="number" id="calc-risk" value="1.0" step="0.1" min="0.1" max="5">
+                </div>
+                <div class="form-group">
+                    <label for="calc-stop">Stop Loss (Pips / Points)</label>
+                    <input type="number" id="calc-stop" value="15" step="1">
+                </div>
+                
+                <div class="calc-results-box">
+                    <div class="result-item">
+                        <span class="label">Max Risk Amount:</span>
+                        <span class="value gold-text" id="res-risk-amt">$100.00</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="label">Recommended Lot Size (Standard):</span>
+                        <span class="value emerald-text" id="res-lot-size">0.67 Lots</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container"></div>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="logo-group nav-link">
+                        <div class="logo-icon-wrapper logo-img-wrapper">
+                            <img src="https://i.ibb.co/X1DT6Xx/photo-2026-07-28-08-00-04.jpg" alt="XE Sniper Logo" class="brand-logo-img">
+                        </div>
+                        <span class="brand-name">XE <span class="gold-text">SNIPER</span></span>
+                    </a>
+                    <p class="footer-tagline">Master Precision Financial Trading with 5 Years of Live Market Experience.</p>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#course" class="nav-link">Full Course</a></li>
+                        <li><a href="#about" class="nav-link">About Us</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Ecosystem</h4>
+                    <ul>
+                        <li><a href="https://t.me/Xe_snipe" target="_blank">Telegram Channel</a></li>
+                        <li><a href="#course" class="nav-link">YouTube Academy</a></li>
+                        <li><a href="#" id="footer-calc-link">Risk Calculator</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Social & Connect</h4>
+                    <div class="social-icons">
+                        <a href="https://t.me/Xe_snipe" target="_blank" title="Telegram"><i data-lucide="send"></i></a>
+                        <a href="#" target="_blank" title="YouTube"><i data-lucide="youtube"></i></a>
+                        <a href="#" target="_blank" title="Twitter / X"><i data-lucide="twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-disclaimer">
+                <p><strong>Financial Risk Disclaimer:</strong> Trading foreign exchange, cryptocurrencies, equities, and commodities carries a high level of risk and may not be suitable for all investors. All content provided by XE Sniper is for educational purposes only.</p>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 XE Sniper. All Rights Reserved. Master Precision Trading.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App JavaScript -->
+    <script src="app.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
